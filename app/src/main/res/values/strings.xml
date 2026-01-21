@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Inversing Bubble</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="save_photo">Save</string>
+    <string name="saved_photo">Photo saved</string>
+    <string name="save_photo_failed">Saving failed</string>
+</resources>

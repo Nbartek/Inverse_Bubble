@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Odwrotna bańka</string>
+    <string name="take_photo">Zrób zdjęcie</string>
+    <string name="saved_photo">Zapisane zdjęcie</string>
+    <string name="save_photo_failed">Zapisywanie się nie udało</string>
+    <string name="save_photo">Zapisz zdjecie</string>
+</resources>

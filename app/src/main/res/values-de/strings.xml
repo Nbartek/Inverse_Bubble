@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Umgekehrte Blase</string>
+    <string name="take_photo">Foto mahen</string>
+    <string name="saved_photo">Foto gespeichert</string>
+    <string name="save_photo_failed">Speichern fehlgeschlagen</string>
+    <string name="save_photo">Speichern</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Inversing Bubble</string>
+    <string name="take_photo">Prenez une photo</string>
+    <string name="saved_photo">photo enregistrée</string>
+    <string name="save_photo_failed">Échec de l\'enregistrement</string>
+    <string name="save_photo">Sauvegarder</string>
+</resources>
